@@ -97,16 +97,73 @@
    "codigo": "h = 0.40\nh=h+0.1\nprint(h)\n",
    "resolvido_em": "2026-12-15",
    "tentativas_ate_acertar": 1
+  },
+  "m01_p02": {
+   "status": "feito",
+   "tentativas": 0,
+   "resolvido_em": "2026-12-15",
+   "via_prova": true
+  },
+  "m01_p01": {
+   "status": "feito",
+   "tentativas": 0,
+   "resolvido_em": "2026-12-15",
+   "via_prova": true
+  },
+  "m01_p03": {
+   "status": "feito",
+   "tentativas": 0,
+   "resolvido_em": "2026-12-15",
+   "via_prova": true
   }
  },
  "missoes": {
   "missao_m01": {
-   "status": "tentando",
-   "tentativas": 1,
-   "ultima": "2026-12-15"
+   "status": "feita",
+   "tentativas": 2,
+   "ultima": "2026-12-15",
+   "feita_em": "2026-12-15"
   }
  },
- "provas": [],
+ "provas": [
+  {
+   "tipo": "modulo",
+   "ref": "m01",
+   "titulo": "Prova · Variáveis e tipos",
+   "nota": 10,
+   "acertos": 6,
+   "total": 6,
+   "tempo_s": 186,
+   "questoes": [
+    {
+     "id": "m01_p02",
+     "ok": true
+    },
+    {
+     "id": "m01_p01",
+     "ok": true
+    },
+    {
+     "id": "m01_e03",
+     "ok": true
+    },
+    {
+     "id": "m01_e04",
+     "ok": true
+    },
+    {
+     "id": "m01_p03",
+     "ok": true
+    },
+    {
+     "id": "m01_e07",
+     "ok": true
+    }
+   ],
+   "data": "2026-12-15",
+   "hora": "17:07"
+  }
+ ],
  "teoria": {
   "m01": "2026-12-15"
  },
