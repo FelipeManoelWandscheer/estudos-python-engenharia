@@ -99,7 +99,13 @@
    "tentativas_ate_acertar": 1
   }
  },
- "missoes": {},
+ "missoes": {
+  "missao_m01": {
+   "status": "tentando",
+   "tentativas": 1,
+   "ultima": "2026-12-15"
+  }
+ },
  "provas": [],
  "teoria": {
   "m01": "2026-12-15"
