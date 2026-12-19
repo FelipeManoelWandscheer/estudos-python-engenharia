@@ -255,6 +255,12 @@
    "tentativas": 2,
    "ultima": "2026-12-15",
    "feita_em": "2026-12-15"
+  },
+  "missao_m02": {
+   "status": "feita",
+   "tentativas": 1,
+   "ultima": "2026-12-19",
+   "feita_em": "2026-12-19"
   }
  },
  "provas": [
