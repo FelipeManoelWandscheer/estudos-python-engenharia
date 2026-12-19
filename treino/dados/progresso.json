@@ -3,100 +3,120 @@
  "exercicios": {
   "m01_e01": {
    "status": "feito",
-   "tentativas": 1,
+   "tentativas": 2,
    "rascunho": "# largura e altura da viga, em metros\nb=0.2\nh=0.5",
-   "ultima": "2026-12-15T15:58:26",
+   "ultima": "2026-12-18T00:08:16",
    "primeira": "2026-12-15T15:58:26",
-   "codigo": "# largura e altura da viga, em metros\nb=0.2\nh=0.5",
+   "codigo": "# largura e altura da viga, em metros\nb=0.2 \nh=0.5",
    "resolvido_em": "2026-12-15",
-   "tentativas_ate_acertar": 1
+   "tentativas_ate_acertar": 1,
+   "revisoes": 1,
+   "ultima_revisao": "2026-12-18"
   },
   "m01_e02": {
    "status": "feito",
-   "tentativas": 1,
-   "rascunho": "nome=\"Viga V1\"   \nn_vigas=4",
-   "ultima": "2026-12-15T15:59:03",
+   "tentativas": 3,
+   "rascunho": "nome=\"Viga V1\"   \nn_vigas=4\n\n",
+   "ultima": "2026-12-18T00:09:55",
    "primeira": "2026-12-15T15:59:03",
-   "codigo": "nome=\"Viga V1\"   \nn_vigas=4",
+   "codigo": "nome=\"Viga V1\"\nn_vigas=4",
    "resolvido_em": "2026-12-15",
-   "tentativas_ate_acertar": 1
+   "tentativas_ate_acertar": 1,
+   "revisoes": 1,
+   "ultima_revisao": "2026-12-18"
   },
   "m01_e03": {
    "status": "feito",
-   "tentativas": 1,
-   "ultima": "2026-12-15T15:59:28",
+   "tentativas": 2,
+   "ultima": "2026-12-18T00:08:52",
    "primeira": "2026-12-15T15:59:28",
    "codigo": "15",
    "resolvido_em": "2026-12-15",
-   "tentativas_ate_acertar": 1
+   "tentativas_ate_acertar": 1,
+   "revisoes": 1,
+   "ultima_revisao": "2026-12-18"
   },
   "m01_e04": {
    "status": "feito",
-   "tentativas": 1,
-   "ultima": "2026-12-15T16:00:05",
+   "tentativas": 2,
+   "ultima": "2026-12-18T00:10:17",
    "primeira": "2026-12-15T16:00:05",
-   "codigo": "7 3",
+   "codigo": "7 3\n",
    "resolvido_em": "2026-12-15",
-   "tentativas_ate_acertar": 1
+   "tentativas_ate_acertar": 1,
+   "revisoes": 1,
+   "ultima_revisao": "2026-12-18"
   },
   "m01_e05": {
    "status": "feito",
-   "tentativas": 2,
-   "ultima": "2026-12-15T16:00:41",
+   "tentativas": 3,
+   "ultima": "2026-12-18T00:09:06",
    "primeira": "2026-12-15T16:00:18",
    "codigo": "L = 5.5  # vão em metros\nprint(L * 2)\n",
    "rascunho": "L = 5.5  # vão em metros\nprint(L * 2)\n",
    "resolvido_em": "2026-12-15",
-   "tentativas_ate_acertar": 2
+   "tentativas_ate_acertar": 2,
+   "revisoes": 1,
+   "ultima_revisao": "2026-12-18"
   },
   "m01_e06": {
    "status": "feito",
-   "tentativas": 1,
+   "tentativas": 2,
    "rascunho": "fck=30\nfck_real=30.0\n\nprint(type(fck))\nprint(type(fck_real))",
-   "ultima": "2026-12-15T16:01:43",
+   "ultima": "2026-12-18T00:11:42",
    "primeira": "2026-12-15T16:01:43",
    "codigo": "fck=30\nfck_real=30.0\n\nprint(type(fck))\nprint(type(fck_real))",
    "resolvido_em": "2026-12-15",
-   "tentativas_ate_acertar": 1
+   "tentativas_ate_acertar": 1,
+   "revisoes": 1,
+   "ultima_revisao": "2026-12-18"
   },
   "m01_e07": {
    "status": "feito",
-   "tentativas": 1,
+   "tentativas": 2,
    "rascunho": "Vao = 6.0\nq = 15.0\nprint(Vao * q)\n",
-   "ultima": "2026-12-15T16:02:10",
+   "ultima": "2026-12-18T00:09:25",
    "primeira": "2026-12-15T16:02:10",
    "codigo": "Vao = 6.0\nq = 15.0\nprint(Vao * q)\n",
    "resolvido_em": "2026-12-15",
-   "tentativas_ate_acertar": 1
+   "tentativas_ate_acertar": 1,
+   "revisoes": 1,
+   "ultima_revisao": "2026-12-18"
   },
   "m01_e08": {
    "status": "feito",
-   "tentativas": 1,
-   "ultima": "2026-12-15T16:02:51",
+   "tentativas": 4,
+   "ultima": "2026-12-18T00:12:21",
    "primeira": "2026-12-15T16:02:51",
    "codigo": "<class 'float'>",
    "resolvido_em": "2026-12-15",
-   "tentativas_ate_acertar": 1
+   "tentativas_ate_acertar": 1,
+   "revisoes": 1,
+   "ultima_revisao": "2026-12-18"
   },
   "m01_e09": {
    "status": "feito",
-   "tentativas": 1,
+   "tentativas": 2,
    "rascunho": "material=\"concreto\"\nfissurada=False\n\nprint(material, fissurada)",
-   "ultima": "2026-12-15T16:03:44",
+   "ultima": "2026-12-18T00:12:49",
    "primeira": "2026-12-15T16:03:44",
-   "codigo": "material=\"concreto\"\nfissurada=False\n\nprint(material, fissurada)",
+   "codigo": "material=\"concreto\"\n\nfissurada=False\n\nprint(material, fissurada)\n",
    "resolvido_em": "2026-12-15",
-   "tentativas_ate_acertar": 1
+   "tentativas_ate_acertar": 1,
+   "revisoes": 1,
+   "ultima_revisao": "2026-12-18"
   },
   "m01_e10": {
    "status": "feito",
-   "tentativas": 1,
+   "tentativas": 2,
    "rascunho": "h = 0.40\nh=h+0.1\nprint(h)\n",
-   "ultima": "2026-12-15T16:04:26",
+   "ultima": "2026-12-18T00:13:18",
    "primeira": "2026-12-15T16:04:26",
-   "codigo": "h = 0.40\nh=h+0.1\nprint(h)\n",
+   "codigo": "h = 0.40\nh=h+0.1\n\nprint(h)",
    "resolvido_em": "2026-12-15",
-   "tentativas_ate_acertar": 1
+   "tentativas_ate_acertar": 1,
+   "revisoes": 1,
+   "ultima_revisao": "2026-12-18"
   },
   "m01_p02": {
    "status": "feito",
@@ -115,6 +135,118 @@
    "tentativas": 0,
    "resolvido_em": "2026-12-15",
    "via_prova": true
+  },
+  "m02_e01": {
+   "status": "feito",
+   "tentativas": 2,
+   "rascunho": "b = 0.20  # m\nh = 0.50  # m\nA=b*h \n\nprint(A)",
+   "ultima": "2026-12-19T01:21:38",
+   "primeira": "2026-12-18T00:26:21",
+   "codigo": "b = 0.20  # m\nh = 0.50  # m\nA=b*h",
+   "resolvido_em": "2026-12-18",
+   "tentativas_ate_acertar": 1,
+   "revisoes": 1,
+   "ultima_revisao": "2026-12-19"
+  },
+  "m02_e02": {
+   "status": "feito",
+   "tentativas": 2,
+   "rascunho": "b = 0.20  # m\nh = 0.50  # m\n\nI=(b*h**3)/12\n\nprint(I)",
+   "ultima": "2026-12-19T01:22:05",
+   "primeira": "2026-12-18T00:26:58",
+   "codigo": "b = 0.20  # m\nh = 0.50  # m\nI=(b*h**3)/12",
+   "resolvido_em": "2026-12-18",
+   "tentativas_ate_acertar": 1,
+   "revisoes": 1,
+   "ultima_revisao": "2026-12-19"
+  },
+  "m02_e03": {
+   "status": "feito",
+   "tentativas": 3,
+   "rascunho": "b = 0.20  # m\nh = 0.50  # m\n\nI=(b*h**3)/12\n\nW=(I/(h/2))",
+   "ultima": "2026-12-19T01:27:44",
+   "primeira": "2026-12-18T00:27:43",
+   "codigo": "b = 0.20  # m\nh = 0.50  # m\n\nI=(b*h**3)/12\n\nW=I/(h/2)",
+   "resolvido_em": "2026-12-18",
+   "tentativas_ate_acertar": 1,
+   "revisoes": 1,
+   "ultima_revisao": "2026-12-19"
+  },
+  "m02_e04": {
+   "status": "feito",
+   "tentativas": 3,
+   "ultima": "2026-12-19T01:27:59",
+   "primeira": "2026-12-18T00:28:13",
+   "codigo": "14\n20",
+   "resolvido_em": "2026-12-18",
+   "tentativas_ate_acertar": 1,
+   "revisoes": 1,
+   "ultima_revisao": "2026-12-19"
+  },
+  "m02_e05": {
+   "status": "feito",
+   "tentativas": 5,
+   "ultima": "2026-12-19T01:28:21",
+   "primeira": "2026-12-18T00:28:32",
+   "codigo": "3 1 \n",
+   "resolvido_em": "2026-12-18",
+   "tentativas_ate_acertar": 2,
+   "revisoes": 1,
+   "ultima_revisao": "2026-12-19"
+  },
+  "m02_e06": {
+   "status": "feito",
+   "tentativas": 3,
+   "ultima": "2026-12-19T01:28:33",
+   "primeira": "2026-12-18T00:29:00",
+   "codigo": "b = 0.20\nh = 0.50\nI = b * h ** 3 / 12\nprint(I)\n",
+   "resolvido_em": "2026-12-18",
+   "tentativas_ate_acertar": 1,
+   "rascunho": "b = 0.20\nh = 0.50\nI = (b * h ** 3) / 12\nprint(I)\n",
+   "revisoes": 1,
+   "ultima_revisao": "2026-12-19"
+  },
+  "m02_e07": {
+   "status": "feito",
+   "tentativas": 3,
+   "rascunho": "q = 15.0        # kN/m\nL = 6.0         # m\nE = 25e6        # kN/m2\nI = (0.2 * 0.5**3) / 12   # m4\nflecha = 5 * q * L**4 / (384 * E * I)\nprint(flecha)\n",
+   "ultima": "2026-12-19T01:28:46",
+   "primeira": "2026-12-18T00:29:45",
+   "codigo": "q = 15.0        # kN/m\nL = 6.0         # m\nE = 25e6        # kN/m2\nI = 0.2 * 0.5**3 / 12   # m4\nflecha = 5 * q * L**4 / (384 * E * I)\nprint(flecha)\n",
+   "resolvido_em": "2026-12-18",
+   "tentativas_ate_acertar": 1,
+   "revisoes": 1,
+   "ultima_revisao": "2026-12-19"
+  },
+  "m02_e08": {
+   "status": "feito",
+   "tentativas": 3,
+   "rascunho": "b_cm = 20   # cm\nh_cm = 50   # cm\n\ng=(b_cm/100)*(h_cm/100)*25\n",
+   "ultima": "2026-12-19T01:27:12",
+   "primeira": "2026-12-19T01:25:44",
+   "codigo": "b_cm = 20   # cm\nh_cm = 50   # cm\n\ng=(b_cm/100)*(h_cm/100)*25\n",
+   "resolvido_em": "2026-12-19",
+   "tentativas_ate_acertar": 3
+  },
+  "m02_e09": {
+   "status": "feito",
+   "tentativas": 1,
+   "rascunho": "import math\nD = 0.40  # m\n\nA= ((math.pi)*D**2)/4\nI=((math.pi)*D**4)/64\n",
+   "ultima": "2026-12-19T01:30:56",
+   "primeira": "2026-12-19T01:30:56",
+   "codigo": "import math\nD = 0.40  # m\n\nA= ((math.pi)*D**2)/4\nI=((math.pi)*D**4)/64\n",
+   "resolvido_em": "2026-12-19",
+   "tentativas_ate_acertar": 1
+  },
+  "m02_e10": {
+   "status": "feito",
+   "tentativas": 1,
+   "rascunho": "import math\n\nfck = 30  # MPa\nEci=5600*(math.sqrt(fck))\n\nEci_arred=round(Eci, 1)",
+   "ultima": "2026-12-19T01:33:35",
+   "primeira": "2026-12-19T01:33:35",
+   "codigo": "import math\n\nfck = 30  # MPa\nEci=5600*(math.sqrt(fck))\n\nEci_arred=round(Eci, 1)",
+   "resolvido_em": "2026-12-19",
+   "tentativas_ate_acertar": 1
   }
  },
  "missoes": {
@@ -165,9 +297,12 @@
   }
  ],
  "teoria": {
-  "m01": "2026-12-15"
+  "m01": "2026-12-15",
+  "m02": "2026-12-18"
  },
  "dias": {
-  "2026-12-15": 10
+  "2026-12-15": 10,
+  "2026-12-18": 18,
+  "2026-12-19": 15
  }
 }
